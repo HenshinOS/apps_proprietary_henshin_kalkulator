@@ -12,7 +12,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.uiui.calculator"
+        applicationId = "com.henshin.calculator"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
